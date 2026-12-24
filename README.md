@@ -1,5 +1,9 @@
 # Analytix One
 
+**Live dashboard:** [https://analytix-one-omega.vercel.app](https://analytix-one-omega.vercel.app)
+
+The hosted dashboard supports browser-based data exploration. Full AI chat requires a reachable AI backend; the local Ollama gateway instructions below apply to local use.
+
 Analytix One is a browser-based dashboard for exploring CSV, TSV, JSON and Excel data, building charts, saving visualizations and asking the built-in assistant about your data.
 
 ## Open the dashboard
