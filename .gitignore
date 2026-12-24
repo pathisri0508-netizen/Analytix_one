@@ -1,0 +1,15 @@
+.venv/
+.mobile-certs/
+__pycache__/
+*.py[cod]
+Analytix_one_mobile.html
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+uploads/
+.DS_Store
+Thumbs.db
